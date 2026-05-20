@@ -1,0 +1,75 @@
+# ============================================================
+# Laravel .gitignore — keeps credentials & generated files out
+# ============================================================
+
+# --- Environment / Secrets (NEVER commit these) ---
+.env
+.env.backup
+.env.production
+.env.staging
+.env.local
+*.env
+
+# --- Vendor / Dependencies (reinstall via composer install) ---
+/vendor/
+/node_modules/
+
+# --- Compiled / Generated assets ---
+/public/hot
+/public/storage
+/public/build
+/storage/*.key
+/storage/app/public/*
+!/storage/app/public/.gitkeep
+/storage/framework/cache/data/*
+!/storage/framework/cache/data/.gitkeep
+/storage/framework/sessions/*
+!/storage/framework/sessions/.gitkeep
+/storage/framework/testing/*
+!/storage/framework/testing/.gitkeep
+/storage/framework/views/*
+!/storage/framework/views/.gitkeep
+/storage/logs/*
+!/storage/logs/.gitkeep
+
+# --- Bootstrap cache (auto-generated) ---
+/bootstrap/cache/*.php
+!/bootstrap/cache/.gitkeep
+
+# --- Composer lock is kept, but not the binary cache ---
+/.composer
+
+# --- IDE / Editor files ---
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- PHP ---
+*.log
+*.cache
+*.pid
+
+# --- NPM / Build tools ---
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# --- Testing ---
+/.phpunit.result.cache
+/phpunit.xml
+coverage/
+.phpunit.cache/
+
+# --- Misc ---
+*.zip
+*.tar.gz
+*.tgz
+mongodb.tgz
+*.pdb
+*.dll
